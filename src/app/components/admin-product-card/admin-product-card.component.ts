@@ -2,11 +2,10 @@ import { Component, EventEmitter, Input, Output } from '@angular/core';
 import { CopPipe } from '../../shared/cop.pipe';
 import { Product } from '../../shared/models';
 import { ProductImageComponent } from '../product-image/product-image.component';
-import { StatusBadgeComponent } from '../status-badge/status-badge.component';
 import { STAGE_LABEL, stageOf } from '../../shared/stage';
 @Component({
   selector: 'app-admin-product-card',
-  imports: [CopPipe, ProductImageComponent, StatusBadgeComponent],
+  imports: [CopPipe, ProductImageComponent],
   templateUrl: './admin-product-card.component.html',
   styleUrl: './admin-product-card.component.css'
 })
